@@ -1,0 +1,27 @@
+{
+  "theme_color": "#ab9082",
+  "background_color": "#b1ddd0",
+  "icons": [
+    {
+      "purpose": "maskable",
+      "sizes": "512x512",
+      "src": "icon512_maskable.png",
+      "type": "image/png"
+    },
+    {
+      "purpose": "any",
+      "sizes": "512x512",
+      "src": "icon512_rounded.png",
+      "type": "image/png"
+    }
+  ],
+  "orientation": "portrait",
+  "display": "standalone",
+  "dir": "auto",
+  "lang": "es-US",
+  "name": "MASKOTAS",
+  "short_name": "MASKOTAS",
+  "start_url": "https://elprofehugo.online/pwa_004/",
+  "scope": "https://elprofehugo.online/pwa_004/",
+  "id": "https://elprofehugo.online/pwa_004/"
+}
